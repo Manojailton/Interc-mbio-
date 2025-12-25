@@ -1,0 +1,7 @@
+{
+  "name": "Intercâmbio Express",
+  "description": "Plataforma ultrarrápida para encontrar bolsas de estudos e intercâmbios internacionais com filtros de duração personalizados.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
